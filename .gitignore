@@ -1,0 +1,32 @@
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Environment Variables & Keys
+.env
+
+# Python Cache & Build
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Local Vector Index Storage (stored locally, not committed)
+vector_store/*.index
+vector_store/*.pkl
+
+# User Uploaded Documents
+data/documents/*
+!data/documents/.gitkeep
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.streamlit/secrets.toml
+*.pt
+*.pth
+*.bin
